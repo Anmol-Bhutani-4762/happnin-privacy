@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HappnIn — Privacy Policy</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f5f0ff;
+            color: #1a1a2e;
+            line-height: 1.7;
+        }
+
+        /* Header */
+        .header {
+            background: linear-gradient(135deg, #B039FF 0%, #8A2BE2 50%, #6A0DAD 100%);
+            color: #fff;
+            text-align: center;
+            padding: 60px 20px 50px;
+        }
+
+        .header h1 {
+            font-size: 42px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            margin-bottom: 8px;
+        }
+
+        .header .tagline {
+            font-size: 18px;
+            font-weight: 400;
+            opacity: 0.9;
+            margin-bottom: 16px;
+        }
+
+        .header .badge {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.2);
+            padding: 6px 18px;
+            border-radius: 50px;
+            font-size: 13px;
+            font-weight: 500;
+        }
+
+        /* Container */
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Effective Date Card */
+        .effective-card {
+            background: #fff;
+            border-radius: 16px;
+            padding: 24px 32px;
+            margin: -28px auto 36px;
+            max-width: 800px;
+            box-shadow: 0 4px 20px rgba(176, 57, 255, 0.12);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .effective-card .info h3 {
+            font-size: 17px;
+            font-weight: 600;
+            color: #1a1a2e;
+        }
+
+        .effective-card .info p {
+            font-size: 14px;
+            color: #666;
+        }
+
+        .effective-card .date-badge {
+            background: linear-gradient(135deg, #B039FF, #8A2BE2);
+            color: #fff;
+            padding: 10px 24px;
+            border-radius: 50px;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        /* Intro */
+        .intro {
+            background: #fff;
+            border-radius: 16px;
+            padding: 28px 32px;
+            margin-bottom: 32px;
+            border: 1px solid #f0e6ff;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+        }
+
+        .intro p {
+            font-size: 15px;
+            color: #444;
+            line-height: 1.7;
+        }
+
+        /* Section */
+        .policy-section {
+            background: #fff;
+            border-radius: 16px;
+            padding: 28px 32px;
+            margin-bottom: 20px;
+            border: 1px solid #f0e6ff;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+        }
+
+        .policy-section h2 {
+            font-size: 20px;
+            font-weight: 700;
+            color: #1a1a2e;
+            margin-bottom: 16px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #f0e6ff;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .policy-section h2 .num {
+            background: linear-gradient(135deg, #B039FF, #8A2BE2);
+            color: #fff;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+
+        .policy-section h3 {
+            font-size: 15px;
+            font-weight: 600;
+            color: #B039FF;
+            margin: 16px 0 8px;
+        }
+
+        .policy-section p {
+            font-size: 14px;
+            color: #444;
+            margin-bottom: 10px;
+            line-height: 1.7;
+        }
+
+        .policy-section ul {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 12px 0;
+        }
+
+        .policy-section ul li {
+            font-size: 14px;
+            color: #444;
+            padding: 5px 0 5px 24px;
+            position: relative;
+            line-height: 1.6;
+        }
+
+        .policy-section ul li::before {
+            content: '';
+            position: absolute;
+            left: 6px;
+            top: 13px;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #B039FF;
+            opacity: 0.5;
+        }
+
+        .highlight-box {
+            background: #f9f5ff;
+            border-left: 4px solid #B039FF;
+            padding: 14px 18px;
+            border-radius: 0 10px 10px 0;
+            margin: 12px 0;
+        }
+
+        .highlight-box p {
+            font-size: 14px;
+            color: #333;
+            margin: 0;
+            font-weight: 500;
+        }
+
+        /* Contact Card */
+        .contact-card {
+            background: linear-gradient(135deg, #f9f5ff, #f0e6ff);
+            border-radius: 16px;
+            padding: 32px;
+            margin: 32px 0;
+            text-align: center;
+            border: 1px solid #e6d5ff;
+        }
+
+        .contact-card h2 {
+            font-size: 22px;
+            font-weight: 700;
+            color: #1a1a2e;
+            margin-bottom: 8px;
+        }
+
+        .contact-card p {
+            font-size: 14px;
+            color: #555;
+            margin-bottom: 16px;
+        }
+
+        .contact-card a.email-btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #B039FF, #8A2BE2);
+            color: #fff;
+            padding: 12px 32px;
+            border-radius: 50px;
+            font-size: 15px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .contact-card a.email-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(176, 57, 255, 0.35);
+        }
+
+        .contact-card .response {
+            font-size: 12px;
+            color: #888;
+            margin-top: 12px;
+        }
+
+        /* Footer */
+        .footer {
+            background: linear-gradient(135deg, #1a1a2e, #2d1b4e);
+            color: #fff;
+            text-align: center;
+            padding: 36px 20px;
+            margin-top: 40px;
+        }
+
+        .footer .app-name {
+            font-size: 22px;
+            font-weight: 700;
+            margin-bottom: 6px;
+        }
+
+        .footer .footer-tagline {
+            font-size: 13px;
+            opacity: 0.7;
+            margin-bottom: 16px;
+        }
+
+        .footer a {
+            color: #d4a5ff;
+            text-decoration: none;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+
+        .footer .copyright {
+            font-size: 12px;
+            opacity: 0.5;
+            margin-top: 16px;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            .header { padding: 40px 16px 40px; }
+            .header h1 { font-size: 32px; }
+            .effective-card { flex-direction: column; text-align: center; padding: 22px 18px; }
+            .policy-section { padding: 20px 18px; }
+            .policy-section h2 { font-size: 18px; }
+            .intro { padding: 20px 18px; }
+            .contact-card { padding: 24px 18px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <div class="header">
+        <h1>HappnIn</h1>
+        <p class="tagline">Privacy Policy</p>
+        <span class="badge">Your Privacy Matters to Us</span>
+    </div>
+
+    <!-- Effective Date -->
+    <div class="container">
+        <div class="effective-card">
+            <div class="info">
+                <h3>Effective Date</h3>
+                <p>This policy is currently in effect and was last reviewed.</p>
+            </div>
+            <div class="date-badge">March 2026</div>
+        </div>
+    </div>
+
+    <!-- Intro -->
+    <div class="container">
+        <div class="intro">
+            <p>At HappnIn, we are committed to protecting your privacy and personal information. This Privacy Policy explains how we collect, use, store, and safeguard your data when you use the HappnIn mobile application. By using HappnIn, you consent to the practices described in this policy.</p>
+        </div>
+    </div>
+
+    <!-- Policy Sections -->
+    <div class="container">
+
+        <!-- Section 1 -->
+        <div class="policy-section">
+            <h2><span class="num">1</span> Information We Collect</h2>
+
+            <h3>Personal Information</h3>
+            <ul>
+                <li>Full name</li>
+                <li>Email address</li>
+                <li>Phone number</li>
+                <li>Profile photo (optional)</li>
+            </ul>
+
+            <h3>Booking Information</h3>
+            <ul>
+                <li>Event bookings and tickets</li>
+                <li>Payment transaction details</li>
+                <li>Booking history</li>
+            </ul>
+
+            <h3>Usage Data</h3>
+            <ul>
+                <li>Events viewed and searched</li>
+                <li>Favorite events</li>
+                <li>App usage patterns</li>
+                <li>Device information</li>
+            </ul>
+
+            <h3>Location Data</h3>
+            <ul>
+                <li>Event locations (with your permission)</li>
+                <li>Used only for displaying event locations on the map</li>
+            </ul>
+        </div>
+
+        <!-- Section 2 -->
+        <div class="policy-section">
+            <h2><span class="num">2</span> How We Use Your Information</h2>
+            <p>We use your data to:</p>
+            <ul>
+                <li>Process and confirm ticket bookings</li>
+                <li>Send booking confirmations and event reminders</li>
+                <li>Enable communication between users and event organisers</li>
+                <li>Improve our services and user experience</li>
+                <li>Send important service updates and notifications</li>
+                <li>Provide customer support</li>
+                <li>Prevent fraud and ensure platform security</li>
+                <li>Analyze app usage and optimize features</li>
+            </ul>
+        </div>
+
+        <!-- Section 3 -->
+        <div class="policy-section">
+            <h2><span class="num">3</span> Information Sharing</h2>
+            <p>We share your information only when necessary:</p>
+
+            <h3>With Event Organisers</h3>
+            <ul>
+                <li>Name, email, and phone for events you have booked</li>
+                <li>Number of tickets purchased</li>
+                <li>Booking references</li>
+            </ul>
+
+            <h3>With Service Providers</h3>
+            <ul>
+                <li>Cloud hosting services (Supabase) for data storage and authentication</li>
+                <li>Analytics providers for app performance monitoring</li>
+            </ul>
+
+            <div class="highlight-box">
+                <p>We DO NOT sell your personal data to third parties, share data for marketing purposes without your consent, or disclose data except as required by law.</p>
+            </div>
+        </div>
+
+        <!-- Section 4 -->
+        <div class="policy-section">
+            <h2><span class="num">4</span> Data Storage &amp; Protection</h2>
+            <p>We implement industry-standard security measures to protect your data:</p>
+            <ul>
+                <li>SSL/TLS encryption for all data transmission</li>
+                <li>Secure, encrypted databases hosted on Supabase cloud infrastructure</li>
+                <li>Row Level Security (RLS) policies ensuring users can only access their own data</li>
+                <li>Regular security audits and updates</li>
+                <li>Secure authentication with email verification and OTP</li>
+                <li>Access controls and role-based permissions</li>
+            </ul>
+            <p>However, no method of transmission over the internet is 100% secure. While we strive to protect your personal information, we cannot guarantee absolute security.</p>
+        </div>
+
+        <!-- Section 5 -->
+        <div class="policy-section">
+            <h2><span class="num">5</span> Your Rights &amp; Choices</h2>
+            <p>You have the right to:</p>
+            <ul>
+                <li><strong>Access</strong> your personal data stored in our systems</li>
+                <li><strong>Update or correct</strong> your information via the Edit Profile screen in the app</li>
+                <li><strong>Delete your account</strong> and all associated data via Profile &rarr; Delete Account</li>
+                <li><strong>Opt-out</strong> of marketing communications and notifications via Settings</li>
+                <li><strong>Withdraw consent</strong> for data processing at any time</li>
+                <li><strong>Request a copy</strong> of your data by contacting us via email</li>
+            </ul>
+            <p>To exercise any of these rights, contact us at <a href="mailto:happnin.connect@gmail.com" style="color: #B039FF; text-decoration: none; font-weight: 600;">happnin.connect@gmail.com</a></p>
+        </div>
+
+        <!-- Section 6 -->
+        <div class="policy-section">
+            <h2><span class="num">6</span> Data Retention</h2>
+            <p>We retain your data as long as:</p>
+            <ul>
+                <li>Your account is active</li>
+                <li>Required for legal or business purposes</li>
+                <li>Needed to resolve disputes</li>
+            </ul>
+            <p>After account deletion, some data may be retained for legal compliance purposes (for example, transaction records may be retained for up to 7 years as required by law).</p>
+        </div>
+
+        <!-- Section 7 -->
+        <div class="policy-section">
+            <h2><span class="num">7</span> Cookies &amp; Tracking</h2>
+            <p>We use cookies and similar technologies to:</p>
+            <ul>
+                <li>Remember your preferences and login state</li>
+                <li>Analyze app usage patterns</li>
+                <li>Improve user experience</li>
+                <li>Track performance metrics</li>
+            </ul>
+            <p>You can control cookie preferences in your device settings.</p>
+        </div>
+
+        <!-- Section 8 -->
+        <div class="policy-section">
+            <h2><span class="num">8</span> Third-Party Services</h2>
+            <p>Our app integrates with the following third-party services:</p>
+            <ul>
+                <li><strong>Supabase</strong> — Cloud database, authentication, and file storage</li>
+                <li><strong>Apple MapKit</strong> — Event location display and mapping</li>
+                <li><strong>Apple Push Notification Service</strong> — Sending notifications to your device</li>
+            </ul>
+            <p>These services have their own privacy policies. We recommend reviewing their policies for more information on how they handle your data.</p>
+        </div>
+
+        <!-- Section 9 -->
+        <div class="policy-section">
+            <h2><span class="num">9</span> Children's Privacy</h2>
+            <p>HappnIn is not intended for users under 18 years of age. We do not knowingly collect personal information from children. If you believe we have inadvertently collected data from a minor, please contact us immediately and we will take steps to delete such information promptly.</p>
+        </div>
+
+        <!-- Section 10 -->
+        <div class="policy-section">
+            <h2><span class="num">10</span> Changes to This Policy</h2>
+            <p>We may update this Privacy Policy periodically to reflect changes in our practices, new features, or legal requirements. We will notify you of significant changes via:</p>
+            <ul>
+                <li>Email notification to your registered email address</li>
+                <li>In-app announcement or notification</li>
+                <li>Updated "Last Updated" date at the top of this page</li>
+            </ul>
+            <p>Continued use of HappnIn after changes to this policy constitutes your acceptance of the updated terms.</p>
+        </div>
+
+        <!-- Section 11 -->
+        <div class="policy-section">
+            <h2><span class="num">11</span> International Data Transfers</h2>
+            <p>Your data may be processed in countries where our cloud servers are located. We ensure appropriate safeguards are in place for all international data transfers in compliance with applicable data protection laws.</p>
+        </div>
+
+    </div>
+
+    <!-- Contact Card -->
+    <div class="container">
+        <div class="contact-card">
+            <h2>Privacy Questions?</h2>
+            <p>If you have any questions, concerns, or requests regarding this Privacy Policy or how we handle your data, please reach out to us.</p>
+            <a href="mailto:happnin.connect@gmail.com?subject=Privacy%20Inquiry%20-%20HappnIn" class="email-btn">happnin.connect@gmail.com</a>
+            <p class="response">We will respond within 48 hours.</p>
+        </div>
+    </div>
+
+    <!-- Consent Notice -->
+    <div class="container">
+        <div class="intro" style="text-align: center; margin-bottom: 0;">
+            <p style="font-weight: 500; color: #333;">By using HappnIn, you acknowledge that you have read and understood this Privacy Policy and consent to the collection, use, and sharing of your information as described above.</p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        <div class="app-name">HappnIn</div>
+        <div class="footer-tagline">Discover Amazing Events In Your City</div>
+        <p><a href="mailto:happnin.connect@gmail.com">happnin.connect@gmail.com</a></p>
+        <div class="copyright">&copy; 2026 HappnIn. All rights reserved.</div>
+    </div>
+
+</body>
+</html>
